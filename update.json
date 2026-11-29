@@ -1,0 +1,25 @@
+{
+  "version": "0.12.2",
+  "min_version": "0.9.0",
+  "published": "2026-11-29",
+  "notes": "· 在线更新：国内网络也能更新——检查清单和下载固件失败时自动换用 jsDelivr 镜像；网页安装增加镜像入口。\n· 按键：电源键翻页更跟手，一发现按下就先翻页，查询间隔缩短。",
+  "app": {
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.12.2-app.bin",
+    "sha256": "394a7fa547af771e1969ef2bae6b6ec66debc243c498964536d153c87cb59b0e",
+    "size": 3358048,
+    "mirrors": [
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-app.bin"
+    ]
+  },
+  "assets": {
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.12.2-assets.bin",
+    "sha256": "78e02a022fa9e772c7af16a9bee44eb23d76fcdd25124f26057b6bdb3d58b289",
+    "size": 2383872,
+    "tag": "0.12.2",
+    "mirrors": [
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-assets.bin"
+    ]
+  }
+}
