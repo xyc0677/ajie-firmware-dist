@@ -1,25 +1,25 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "min_version": "0.9.0",
-  "published": "2026-11-29",
-  "notes": "· 格式：新增 MOBI / AZW / AZW3 / PRC（无 DRM）、FB2（含 .fb2.zip）、HTML、Markdown、RTF、DOCX 阅读；TXT 自动识别 UTF-16、Big5、Shift-JIS、EUC-JP。\n· 阅读：取词支持成语和日语词、查词卡一键加入生词本并带出处页码；孤行寡行控制；多设备进度“最新位置赢”（询问 / 自动跳转 / 忽略）；书库读出系列与出版社并可按作者、系列筛选；后台预排版，翻页不再等排版。\n· 显示：智能刷新（按变化量选快刷、灰阶或整屏）、静置整理（默认关）、灰阶条校准页。\n· 设置：分“常用”和“高级”两层，首页默认只留在读卡，新增“精简模式”；主存储快满时自动清理旧数据，设置不会因存满丢失；设置键加版本迁移。\n· 体验：首次开机引导、英文界面（语言可选）、界面大小（标准/大）。\n· 格式：MOBI 的脚注与精确目录、老式压缩的 MOBI、DOCX 表格与图片、文字型 PDF（基础版）。\n· 更新：更新清单可离线签名验签；国内网络下检查和下载自动换用镜像。\n· 发布：网页安装增加“检测线路”，浏览器里逐条试线路并自动选最快的。",
+  "published": "2026-11-30",
+  "notes": "· 输入：屏幕拼音输入法（设备名称、用户名、待办、书架搜索和新建分类等可输中文）。\n· 传书：文件名过长或含非法字符时自动整理而不是拒绝；失败时给出具体原因；一次传 zip 压缩包会自动解开入库；补上 PDF、CBZ 的上传；可选传完按书名改名。\n· 电量：充满显示 100% 并画满图标，数字不再来回跳；关于页显示电压和估算剩余使用时间；低电量（20% / 10% / 5%）逐级省电、提示和保存后关机。\n· 笔记：划线、书摘、批注、书签和生词按书导出成 Markdown（可选推到 WebDAV 或 Webhook）；没有封面的书自动生成封面。\n· 书架与统计：分类可排序、批量改分类、按作者和系列分组；每本书的近 30 天阅读曲线；年度阅读报告与年度读书目标。\n· 设备名称：界面上的“AJie”可以改成自己的名字；图片锁屏样式新增“叠加仅日期”。\n· 稳定：下载时避开屏幕推送以减少显示欠载；关闭会引起欠载的内存诊断输出。",
   "app": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.13.0-app.bin",
-    "sha256": "c610c6295d1ccf9ef7fbf8e5b3010c9e63b997aef9e51262192fa52c742b3e56",
-    "size": 3485248,
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.0-app.bin",
+    "sha256": "3c529b67cc76dc8968b5a51b4dc2c481cdc87ae654d422915d5a5167fc7469e7",
+    "size": 3559760,
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-app.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-app.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.0/AJie-0.14.0-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.0/AJie-0.14.0-app.bin"
     ]
   },
   "assets": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.13.0-assets.bin",
-    "sha256": "afe2212d921522a251d49cda27aede2c187bb0352a9039ce70f8424e1580e793",
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.0-assets.bin",
+    "sha256": "7764e142eeb42199884ab44d95702300a605325282b06bc0c64971747965df2b",
     "size": 2383872,
-    "tag": "0.13.0",
+    "tag": "0.14.0",
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-assets.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-assets.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.0/AJie-0.14.0-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.0/AJie-0.14.0-assets.bin"
     ]
   }
 }
