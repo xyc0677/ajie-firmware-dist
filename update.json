@@ -1,25 +1,25 @@
 {
-  "version": "0.12.2",
+  "version": "0.13.0",
   "min_version": "0.9.0",
   "published": "2026-11-29",
-  "notes": "· 在线更新：国内网络也能更新——检查清单和下载固件失败时自动换用 jsDelivr 镜像；网页安装增加镜像入口。\n· 按键：电源键翻页更跟手，一发现按下就先翻页，查询间隔缩短。",
+  "notes": "· 格式：新增 MOBI / AZW / AZW3 / PRC（无 DRM）、FB2（含 .fb2.zip）、HTML、Markdown、RTF、DOCX 阅读；TXT 自动识别 UTF-16、Big5、Shift-JIS、EUC-JP。\n· 阅读：取词支持成语和日语词、查词卡一键加入生词本并带出处页码；孤行寡行控制；多设备进度“最新位置赢”（询问 / 自动跳转 / 忽略）；书库读出系列与出版社并可按作者、系列筛选；后台预排版，翻页不再等排版。\n· 显示：智能刷新（按变化量选快刷、灰阶或整屏）、静置整理（默认关）、灰阶条校准页。\n· 设置：分“常用”和“高级”两层，首页默认只留在读卡，新增“精简模式”；主存储快满时自动清理旧数据，设置不会因存满丢失；设置键加版本迁移。\n· 体验：首次开机引导、英文界面（语言可选）、界面大小（标准/大）。\n· 格式：MOBI 的脚注与精确目录、老式压缩的 MOBI、DOCX 表格与图片、文字型 PDF（基础版）。\n· 更新：更新清单可离线签名验签；国内网络下检查和下载自动换用镜像。\n· 发布：网页安装增加“检测线路”，浏览器里逐条试线路并自动选最快的。",
   "app": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.12.2-app.bin",
-    "sha256": "394a7fa547af771e1969ef2bae6b6ec66debc243c498964536d153c87cb59b0e",
-    "size": 3358048,
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.13.0-app.bin",
+    "sha256": "c610c6295d1ccf9ef7fbf8e5b3010c9e63b997aef9e51262192fa52c742b3e56",
+    "size": 3485248,
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-app.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-app.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-app.bin"
     ]
   },
   "assets": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.12.2-assets.bin",
-    "sha256": "78e02a022fa9e772c7af16a9bee44eb23d76fcdd25124f26057b6bdb3d58b289",
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.13.0-assets.bin",
+    "sha256": "afe2212d921522a251d49cda27aede2c187bb0352a9039ce70f8424e1580e793",
     "size": 2383872,
-    "tag": "0.12.2",
+    "tag": "0.13.0",
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-assets.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.12.2/AJie-0.12.2-assets.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.13.0/AJie-0.13.0-assets.bin"
     ]
   }
 }
