@@ -1,25 +1,25 @@
 {
-  "version": "0.14.2",
+  "version": "0.14.3",
   "min_version": "0.9.0",
   "published": "2026-11-30",
-  "notes": "· 屏保：“图片”屏保左下角的日期小签改为跟“图片锁屏样式”走，默认（铺满屏幕）整屏只有图片，不再显示日期。",
+  "notes": "· 屏保：图片比例和屏幕差太多时不再裁剪，改为完整显示（留白边），不会再把封面的书名和两侧文字切掉；休眠画屏保前先整屏刷一次白，避免上一页的字影透在壁纸底下。",
   "app": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.2-app.bin",
-    "sha256": "ebe24ddd55dbefc637b44683c65683dced185084d08e3dbc8cbb39c2c636432d",
-    "size": 3559888,
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.3-app.bin",
+    "sha256": "4781e472638642e87995c0b28db55f64b63756cf97323d3132c3b65da598395a",
+    "size": 3560368,
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-app.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-app.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.3/AJie-0.14.3-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.3/AJie-0.14.3-app.bin"
     ]
   },
   "assets": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.2-assets.bin",
-    "sha256": "25d50870c6afbf140e460e8967fef07bfbf2e9bf858681066babd37802adf1c7",
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.3-assets.bin",
+    "sha256": "936d1ce4890eff25a656353e84d2078f8efdea0358f786eb2a34f177421b0fd5",
     "size": 2383872,
-    "tag": "0.14.2",
+    "tag": "0.14.3",
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-assets.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-assets.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.3/AJie-0.14.3-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.3/AJie-0.14.3-assets.bin"
     ]
   }
 }
