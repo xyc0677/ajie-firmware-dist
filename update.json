@@ -1,25 +1,25 @@
 {
-  "version": "0.14.5",
+  "version": "0.14.6",
   "min_version": "0.9.0",
   "published": "2026-11-30",
-  "notes": "· 传书网页：屏保图片上传时可以缩小到“完整显示”（留白边）也可以放大，新增“完整显示”和“铺满”两个按钮，比例差很多的图默认完整显示；删除屏保图片不再整页重新加载，点击后立即消失，删得快。",
+  "notes": "· 触摸：修复输入 Wi‑Fi 密码等场景一次点按打出两个字符的问题（“刷屏时补发点按”不再把触发刷屏的那一下当成新点按补发）。",
   "app": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.5-app.bin",
-    "sha256": "7b22d04e40668c950268f76b94b22824c914e974641595b1442afe88be13166a",
-    "size": 3561728,
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.6-app.bin",
+    "sha256": "698da178430eee91f0f77caad985d06237fa0858b505d2328e2df8df524add54",
+    "size": 3561776,
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-app.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-app.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.6/AJie-0.14.6-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.6/AJie-0.14.6-app.bin"
     ]
   },
   "assets": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.5-assets.bin",
-    "sha256": "0e9a52e5450216406d894c6fbac552574666cf71816de649b67986a4a962fd22",
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.6-assets.bin",
+    "sha256": "95bd8976b44d3a7224286eac2386c4eb293e158ee756ca242f21e2e642389455",
     "size": 2383872,
-    "tag": "0.14.5",
+    "tag": "0.14.6",
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-assets.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-assets.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.6/AJie-0.14.6-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.6/AJie-0.14.6-assets.bin"
     ]
   }
 }
