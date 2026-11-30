@@ -1,25 +1,25 @@
 {
-  "version": "0.14.1",
+  "version": "0.14.2",
   "min_version": "0.9.0",
   "published": "2026-11-30",
-  "notes": "· 稳定：调试口回复改为在两次推屏之间取样，不再因遍历内存让显示驱动欠载（只影响接电脑做调试的场景）；新增开书欠载复现脚本与真机冒烟测试的等待放宽。\n· 屏保：图片类屏保找不到图片时显示白屏加月亮徽标，不再退回显示日期的诗文页。",
+  "notes": "· 屏保：“图片”屏保左下角的日期小签改为跟“图片锁屏样式”走，默认（铺满屏幕）整屏只有图片，不再显示日期。",
   "app": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.1-app.bin",
-    "sha256": "fd18d4d451ff892d0fe2c429727b521a68be3b38784e71db27eaa14738d5f49a",
-    "size": 3559952,
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.2-app.bin",
+    "sha256": "ebe24ddd55dbefc637b44683c65683dced185084d08e3dbc8cbb39c2c636432d",
+    "size": 3559888,
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.1/AJie-0.14.1-app.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.1/AJie-0.14.1-app.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-app.bin"
     ]
   },
   "assets": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.1-assets.bin",
-    "sha256": "5d02eb25c821907e78eab6dd5d4379203b76cc3f4883fbbec5a74d1f1eb7f2b0",
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.2-assets.bin",
+    "sha256": "25d50870c6afbf140e460e8967fef07bfbf2e9bf858681066babd37802adf1c7",
     "size": 2383872,
-    "tag": "0.14.1",
+    "tag": "0.14.2",
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.1/AJie-0.14.1-assets.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.1/AJie-0.14.1-assets.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.2/AJie-0.14.2-assets.bin"
     ]
   }
 }
