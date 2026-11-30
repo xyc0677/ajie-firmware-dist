@@ -1,25 +1,25 @@
 {
-  "version": "0.14.4",
+  "version": "0.14.5",
   "min_version": "0.9.0",
   "published": "2026-11-30",
-  "notes": "· 按键：电源键双击的判定间隔收窄到 260 毫秒，连着翻页时不再误回上一页；设置 → 高级 → 阅读操作新增“电源键双击上一页”开关，关掉后双击只是连翻两页。",
+  "notes": "· 传书网页：屏保图片上传时可以缩小到“完整显示”（留白边）也可以放大，新增“完整显示”和“铺满”两个按钮，比例差很多的图默认完整显示；删除屏保图片不再整页重新加载，点击后立即消失，删得快。",
   "app": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.4-app.bin",
-    "sha256": "f699e75319c3d2d275ced147c9a7cf82897a94d25cab94e7344f5c7b51d43949",
-    "size": 3560224,
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.5-app.bin",
+    "sha256": "7b22d04e40668c950268f76b94b22824c914e974641595b1442afe88be13166a",
+    "size": 3561728,
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.4/AJie-0.14.4-app.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.4/AJie-0.14.4-app.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-app.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-app.bin"
     ]
   },
   "assets": {
-    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.4-assets.bin",
-    "sha256": "37e730c895bb9c00d418645e3e0865b3172bb646c53fb28585a81877885ffd2d",
+    "url": "https://veradroid.wenjin.jp/static/ajie/firmware/AJie-0.14.5-assets.bin",
+    "sha256": "0e9a52e5450216406d894c6fbac552574666cf71816de649b67986a4a962fd22",
     "size": 2383872,
-    "tag": "0.14.4",
+    "tag": "0.14.5",
     "mirrors": [
-      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.4/AJie-0.14.4-assets.bin",
-      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.4/AJie-0.14.4-assets.bin"
+      "https://cdn.jsdmirror.com/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-assets.bin",
+      "https://gcore.jsdelivr.net/gh/xyc0677/ajie-firmware-dist@v0.14.5/AJie-0.14.5-assets.bin"
     ]
   }
 }
